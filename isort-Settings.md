@@ -8,3 +8,6 @@ isort follows the following priority when applying settings:
 * Settings placed in a .isort.cfg file within the users home directory.
 * Settings placed in a .editorconfig file within the project's directory.
 * Settings placed in a .editorconfig file within the users home directory.
+
+## Full reference of isort settings
+Below is a full reference of every setting isort accepts, alongside a basic explanation of its use.

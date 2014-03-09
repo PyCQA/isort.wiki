@@ -3,3 +3,4 @@ Welcome to the isort wiki! All isort related documentation that goes beyond the 
 - [All available isort plugins](https://github.com/timothycrosley/isort/wiki/isort-Plugins)
 - [Projects using isort](https://github.com/timothycrosley/isort/wiki/Projects-Using-isort)
 - [A full reference of isort settings](https://github.com/timothycrosley/isort/wiki/isort-Settings)
+- [Related projects](https://github.com/timothycrosley/isort/wiki/Related-Projects)

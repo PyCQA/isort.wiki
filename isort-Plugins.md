@@ -1,0 +1,7 @@
+Several plugins have been written that allow you to use isort to add, remove, and sort imports from the comfort of your favorite text editor:
+
+- **Kate**: https://github.com/timothycrosley/isort#installing-isorts-kate-plugin -written and maintained by @timothycrosley
+- **VIM**: https://github.com/fisadev/vim-isort#installation - written and maintained by @fisadev.
+- **Emacs**: https://github.com/paetzke/py-isort.el - written and maintained by @paetzke.
+- **Sublime**: https://github.com/thijsdezoete/sublime-text-isort-plugin#install - written and maintained by @thijsdezoete.
+- **Your Plugin**: If you create a new plugin, please feel free to add a reference to it here.

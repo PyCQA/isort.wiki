@@ -1,4 +1,4 @@
-isort provides several ways to configure its behavior, so that it can work well with your project's style guidelines. 
+isort provides several ways to configure its behavior, so that it can work well with your project's unique style guidelines. 
 
 isort follows the following priority when applying settings:
 * Settings manually passed into the Python SortImports class.

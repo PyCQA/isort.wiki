@@ -11,6 +11,7 @@ isort is one of many projects that has the goal of helping Python developers ach
 * [docformatter](https://github.com/myint/docformatter) - Formats docstrings to follow PEP 257.
 * [unify](https://github.com/myint/unify) - Modifies strings to all use the same quote where possible.
 * [pyformat](https://github.com/myint/pyformat) - A general Python code formatter - that combines all of the tools listed above to provide a single command to improve several aspects of Python code.
+* [importmagic](https://github.com/alecthomas/importmagic) - Automates importing while adhering to PEP 8.
 
 ## General re-factoring tools
 * [rope](http://rope.sourceforge.net/) - A python refactoring library with several features.

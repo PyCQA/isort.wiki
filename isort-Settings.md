@@ -13,6 +13,7 @@ isort follows the following priority when applying settings:
 Below is a full reference of every setting isort accepts, alongside a basic explanation of its use:
 * **force_to_top**: Forces a list of imports to the top of their respective section. This works well for handling the unfortunate cases of import dependencies that occur in many projects.
 * **skip**: A list of files to skip sorting completely.
+* **not_skip**: A list of files to never skip sorting.
 * **line_lenght**: An integer that represents the longest line-length you want a single import to take. Defaults to 80.
 * **known_standard_library**: A list of imports that will be forced to display withing the standard library category.
 * **known_third_party**: A list of imports that will be forced to display withing the third party category.
@@ -33,5 +34,6 @@ Below is a full reference of every setting isort accepts, alongside a basic expl
 * **atomic**: If set to true - isort will only change a file in place if the resulting file has correct Python syntax. This defaults to false because it can only work if the version of code having it's imports sorted is running the same version of Python as isort itself.
 * **lines_after_imports**: Forces a certain number of lines after the imports and before the first line of functional code. By default this is 2 lines if the first line of code is a class or function. Otherwise it's 1.
 * **combine_as_imports**: If set to true - isort will combine as imports on the same line within for import statements. By default isort forces all as imports to display on their own lines.
-
+* **force_adds**: If set to true - isort will add imports even if the file specified is currently completely empty.
+* **combine_star**: If set to true - ensures that if a star import is present, nothing else is imported from that namespace.
 

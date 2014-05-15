@@ -36,4 +36,4 @@ Below is a full reference of every setting isort accepts, alongside a basic expl
 * **combine_as_imports**: If set to true - isort will combine as imports on the same line within for import statements. By default isort forces all as imports to display on their own lines.
 * **force_adds**: If set to true - isort will add imports even if the file specified is currently completely empty.
 * **combine_star**: If set to true - ensures that if a star import is present, nothing else is imported from that namespace.
-
+* **verbose**: If set to true - isort will print out verbose information such as when a file is skipped intentionally or when a file check is successful.

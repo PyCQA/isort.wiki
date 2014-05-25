@@ -4,4 +4,5 @@ Several plugins have been written that allow you to use isort to add, remove, an
 - **VIM**: https://github.com/fisadev/vim-isort#installation - written and maintained by @fisadev.
 - **Emacs**: https://github.com/paetzke/py-isort.el - written and maintained by @paetzke.
 - **Sublime**: https://github.com/thijsdezoete/sublime-text-isort-plugin#install - written and maintained by @thijsdezoete.
+- **[Atom](https://atom.io/)**: https://github.com/bh/atom-python-isort - written and maintained by @bh.
 - **Your Plugin**: If you create a new plugin, please feel free to add a reference to it here.

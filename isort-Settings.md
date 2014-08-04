@@ -37,3 +37,4 @@ Below is a full reference of every setting isort accepts, alongside a basic expl
 * **force_adds**: If set to true - isort will add imports even if the file specified is currently completely empty.
 * **combine_star**: If set to true - ensures that if a star import is present, nothing else is imported from that namespace.
 * **verbose**: If set to true - isort will print out verbose information such as when a file is skipped intentionally or when a file check is successful.
+* **settings-path**: Can be used from the command line to manually specify the location of a settings file.

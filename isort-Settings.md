@@ -14,7 +14,7 @@ Below is a full reference of every setting isort accepts, alongside a basic expl
 * **force_to_top**: Forces a list of imports to the top of their respective section. This works well for handling the unfortunate cases of import dependencies that occur in many projects.
 * **skip**: A list of files to skip sorting completely.
 * **not_skip**: A list of files to never skip sorting.
-* **line_lenght**: An integer that represents the longest line-length you want a single import to take. Defaults to 80.
+* **line_length**: An integer that represents the longest line-length you want a single import to take. Defaults to 80.
 * **known_standard_library**: A list of imports that will be forced to display withing the standard library category.
 * **known_third_party**: A list of imports that will be forced to display withing the third party category.
 * **known_first_party**: A list of imports that will be forced to display withing the first party category.

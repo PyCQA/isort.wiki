@@ -7,4 +7,5 @@ Several plugins have been written that allow you to use isort to add, remove, an
 - **Emacs**: https://github.com/paetzke/py-isort.el - written and maintained by @paetzke.
 - **Sublime**: https://github.com/thijsdezoete/sublime-text-isort-plugin#install - written and maintained by @thijsdezoete.
 - **[Atom](https://atom.io/)**: https://github.com/bh/atom-python-isort - written and maintained by @bh.
+- **[pre-commit](http://pre-commit.com/)**: https://github.com/FalconSocial/pre-commit-python-sorter - written and maintained by @dinoshauer.
 - **Your Plugin**: If you create a new plugin, please feel free to add a reference to it here.

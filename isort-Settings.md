@@ -14,7 +14,8 @@ Below is a full reference of every setting isort accepts, alongside a basic expl
 * **force_to_top**: Forces a list of imports to the top of their respective section. This works well for handling the unfortunate cases of import dependencies that occur in many projects.
 * **skip**: A list of files to skip sorting completely.
 * **not_skip**: A list of files to never skip sorting.
-* **line_length**: An integer that represents the longest line-length you want a single import to take. Defaults to 80.
+* **line_length**: An integer that represents the longest line-length you want a single import to take. Defaults to 79.
+* **wrap_length**: An integer that represents the longest line-length you want when wrapping. If not set will default to line_length.
 * **known_standard_library**: A list of imports that will be forced to display withing the standard library category.
 * **known_third_party**: A list of imports that will be forced to display withing the third party category.
 * **known_first_party**: A list of imports that will be forced to display withing the first party category.
@@ -38,3 +39,16 @@ Below is a full reference of every setting isort accepts, alongside a basic expl
 * **combine_star**: If set to true - ensures that if a star import is present, nothing else is imported from that namespace.
 * **verbose**: If set to true - isort will print out verbose information such as when a file is skipped intentionally or when a file check is successful.
 * **settings-path**: Can be used from the command line to manually specify the location of a settings file.
+* **include_trailing_comma**: Will set isort to automatically add a trailing comma to the end of from imports.
+* **from_first**: If set, from imports will be displayed above normal (straight) imports.
+
+For example:
+
+    from os import path
+    import os
+
+and not the default behavior of:
+
+    import os
+    from os import path
+

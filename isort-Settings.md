@@ -42,13 +42,13 @@ Below is a full reference of every setting isort accepts, alongside a basic expl
 * **include_trailing_comma**: Will set isort to automatically add a trailing comma to the end of from imports.
 * **from_first**: If set, from imports will be displayed above normal (straight) imports.
 
-For example:
+  For example:
 
-    from os import path
-    import os
+      from os import path
+      import os
 
-and not the default behavior of:
+  and not the default behavior of:
 
-    import os
-    from os import path
+      import os
+      from os import path
 

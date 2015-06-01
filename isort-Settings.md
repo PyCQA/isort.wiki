@@ -16,9 +16,9 @@ Below is a full reference of every setting isort accepts, alongside a basic expl
 * **not_skip**: A list of files to never skip sorting.
 * **line_length**: An integer that represents the longest line-length you want a single import to take. Defaults to 79.
 * **wrap_length**: An integer that represents the longest line-length you want when wrapping. If not set will default to line_length.
-* **known_standard_library**: A list of imports that will be forced to display withing the standard library category.
-* **known_third_party**: A list of imports that will be forced to display withing the third party category.
-* **known_first_party**: A list of imports that will be forced to display withing the first party category.
+* **known_standard_library**: A list of imports that will be forced to display within the standard library category.
+* **known_third_party**: A list of imports that will be forced to display within the third party category.
+* **known_first_party**: A list of imports that will be forced to display within the first party category.
 * **multi_line_output**: An integer that represents how you want imports to be displayed if they're long enough to span multiple lines. A full definition of all possible modes can be found [here](https://github.com/timothycrosley/isort#multi-line-output-modes).
 * **forced_separate**: A list of modules that you want to appear in their own separate section.
 * **indent**: An integer that represents the number of spaces you would like to indent by or Tab to indent by a single tab.
@@ -31,7 +31,7 @@ Below is a full reference of every setting isort accepts, alongside a basic expl
 * **import_heading_firstparty**: A comment to consistently place directly above imports from the current project.
 * **import_heading_localfolder**: A comment to consistently place directly above imports that start with '.'.
 * **balanced_wrapping**: If set to true - for each multi-line import statement isort will dynamically change the import length to the one that produces the most balanced grid, while staying below the maximum import length defined.
-* **order_by_type**: If set to true - isort will create separate sections withing "from" imports for CONSTANTS, Classes, and modules/functions.
+* **order_by_type**: If set to true - isort will create separate sections within "from" imports for CONSTANTS, Classes, and modules/functions.
 * **atomic**: If set to true - isort will only change a file in place if the resulting file has correct Python syntax. This defaults to false because it can only work if the version of code having it's imports sorted is running the same version of Python as isort itself.
 * **lines_after_imports**: Forces a certain number of lines after the imports and before the first line of functional code. By default this is 2 lines if the first line of code is a class or function. Otherwise it's 1.
 * **combine_as_imports**: If set to true - isort will combine as imports on the same line within for import statements. By default isort forces all as imports to display on their own lines.

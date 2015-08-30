@@ -9,6 +9,12 @@ isort follows the following priority when applying settings:
 * Settings placed in a .editorconfig file within the project's directory.
 * Settings placed in a .editorconfig file within the users home directory.
 
+## Setting list settings from the command line
+
+When you set a command line argument that can be set more then once (For Example: skip) you must fully specify for each setting. For example to skip file1.py and file2.py do:
+
+    isort --skip file1.py --skip file2.py
+
 ## Full reference of isort settings
 Below is a full reference of every setting isort accepts, alongside a basic explanation of its use:
 * **force_to_top**: Forces a list of imports to the top of their respective section. This works well for handling the unfortunate cases of import dependencies that occur in many projects.
@@ -51,4 +57,3 @@ Below is a full reference of every setting isort accepts, alongside a basic expl
 
       import os
       from os import path
-

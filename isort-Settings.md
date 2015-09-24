@@ -47,6 +47,7 @@ Below is a full reference of every setting isort accepts, alongside a basic expl
 * **settings-path**: Can be used from the command line to manually specify the location of a settings file.
 * **include_trailing_comma**: Will set isort to automatically add a trailing comma to the end of from imports.
 * **from_first**: If set, from imports will be displayed above normal (straight) imports.
+* **force_sort_within_sections**: If set, imports will be sorted within there section independent to the import_type.
 * **force_alphabetical_sort**: If set, forces all imports to be sorted as a single section, instead of within other groups (such as straight vs from).
 
   For example:

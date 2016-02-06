@@ -10,4 +10,5 @@ Here are just a few of them:
 - [captainhook](https://github.com/alexcouper/captainhook): A set of configurable git hooks and checks.
 - [Frosted](https://github.com/timothycrosley/frosted): A simple program which checks Python source files for errors.
 - [Pies](https://github.com/timothycrosley/pies): A simple way to write one application that runs on PY2 and 3.
+- [Django](https://github.com/django/django): The Web framework for perfectionists with deadlines. https://www.djangoproject.com/
 - **insert your project here**: I hope you will find isort useful for your project as well! If you do, feel free to update this page and add your projects name & summary.

@@ -41,7 +41,7 @@ Below is a full reference of every setting isort accepts, alongside a basic expl
 * **order_by_type**: If set to true - isort will create separate sections within "from" imports for CONSTANTS, Classes, and modules/functions.
 * **atomic**: If set to true - isort will only change a file in place if the resulting file has correct Python syntax. This defaults to false because it can only work if the version of code having it's imports sorted is running the same version of Python as isort itself.
 * **lines_after_imports**: Forces a certain number of lines after the imports and before the first line of functional code. By default this is 2 lines if the first line of code is a class or function. Otherwise it's 1.
-* **combine_as_imports**: If set to true - isort will combine as imports on the same line within for import statements. By default isort forces all as imports to display on their own lines.
+* **combine_as_imports**: If set to true - isort will combine `as` imports on the same line within for import statements. By default isort forces all `as` imports to display on their own lines.
 * **force_adds**: If set to true - isort will add imports even if the file specified is currently completely empty.
 * **combine_star**: If set to true - ensures that if a star import is present, nothing else is imported from that namespace.
 * **verbose**: If set to true - isort will print out verbose information such as when a file is skipped intentionally or when a file check is successful.

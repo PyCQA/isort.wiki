@@ -5,7 +5,7 @@ Several plugins have been written that allow you to use isort to add, remove, an
   - https://github.com/fisadev/vim-isort#installation - written and maintained by @fisadev.
   - `command! -range=% Isort :<line1>,<line2>! isort -` - just add this to your ~/.vimrc
 - **Emacs**: https://github.com/paetzke/py-isort.el - written and maintained by @paetzke.
-- **Sublime**: https://github.com/thijsdezoete/sublime-text-isort-plugin#install - written and maintained by @thijsdezoete.
+- **Sublime**: https://github.com/iham/sublime-text-isort-plugin#install - written @thijsdezoete updated by @jcugat and recently maintained by @iham.
 - **[Atom](https://atom.io/)**: https://github.com/bh/atom-python-isort - written and maintained by @bh.
 - **[pre-commit](http://pre-commit.com/)**: https://github.com/FalconSocial/pre-commit-python-sorter - written and maintained by @dinoshauer.
 - **Pycharm**

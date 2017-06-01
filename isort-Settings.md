@@ -26,7 +26,7 @@ Below is a full reference of every setting isort accepts, alongside a basic expl
 * **known_third_party**: A list of imports that will be forced to display within the third party category.
 * **known_first_party**: A list of imports that will be forced to display within the first party category.
 * **multi_line_output**: An integer that represents how you want imports to be displayed if they're long enough to span multiple lines. A full definition of all possible modes can be found [here](https://github.com/timothycrosley/isort#multi-line-output-modes).
-* **forced_separate**: A list of modules that you want to appear in their own separate section.
+* **forced_separate**: A list of modules that you want to appear in their own separate section. NOTE: This does not work with custom organized sections. For that use known_{section} instead.
 * **indent**: An integer that represents the number of spaces you would like to indent by or Tab to indent by a single tab.
 * **length_sort**: If set to true - imports will be sorted by their length instead of alphabetically.
 * **force_single_line**: If set to true - instead of wrapping multi-line from style imports, each import will be forced to display on its own line.

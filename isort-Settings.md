@@ -19,6 +19,7 @@ When you set a command line argument that can be set more then once (For Example
 Below is a full reference of every setting isort accepts, alongside a basic explanation of its use:
 * **force_to_top**: Forces a list of imports to the top of their respective section. This works well for handling the unfortunate cases of import dependencies that occur in many projects.
 * **skip**: A list of files to skip sorting completely.
+* **skip_glob**: A list of glob patterns to skip sorting completely.
 * **not_skip**: A list of files to never skip sorting.
 * **line_length**: An integer that represents the longest line-length you want a single import to take. Defaults to 79.
 * **wrap_length**: An integer that represents the longest line-length you want when wrapping. If not set will default to line_length.

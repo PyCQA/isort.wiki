@@ -26,7 +26,7 @@ Below is a full reference of every setting isort accepts, alongside a basic expl
 * **known_standard_library**: A list of imports that will be forced to display within the standard library category.
 * **known_third_party**: A list of imports that will be forced to display within the third party category.
 * **known_first_party**: A list of imports that will be forced to display within the first party category.
-* **virtual-env**: Virtual environment to use for determining whether a package is third-party.
+* **virtual_env**: Virtual environment to use for determining whether a package is third-party.
 * **multi_line_output**: An integer that represents how you want imports to be displayed if they're long enough to span multiple lines. A full definition of all possible modes can be found [here](https://github.com/timothycrosley/isort#multi-line-output-modes).
 * **forced_separate**: A list of modules that you want to appear in their own separate section. NOTE: This does not work with custom organized sections. For that use known_{section} instead.
 * **indent**: An integer that represents the number of spaces you would like to indent by or Tab to indent by a single tab.

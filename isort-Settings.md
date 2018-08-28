@@ -23,6 +23,7 @@ Below is a full reference of every setting isort accepts, alongside a basic expl
 * **not_skip**: A list of files to never skip sorting.
 * **line_length**: An integer that represents the longest line-length you want a single import to take. Defaults to 79.
 * **wrap_length**: An integer that represents the longest line-length you want when wrapping. If not set will default to line_length.
+* **known_future_library**: A list of imports that will be forced to display within the future library category.
 * **known_standard_library**: A list of imports that will be forced to display within the standard library category.
 * **known_third_party**: A list of imports that will be forced to display within the third party category.
 * **known_first_party**: A list of imports that will be forced to display within the first party category.

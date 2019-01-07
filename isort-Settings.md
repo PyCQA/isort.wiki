@@ -33,7 +33,7 @@ Below is a full reference of every setting isort accepts, alongside a basic expl
 * **indent**: An integer that represents the number of spaces you would like to indent by or Tab to indent by a single tab.
 * **length_sort**: If set to true - imports will be sorted by their length instead of alphabetically.
 * **force_single_line**: If set to true - instead of wrapping multi-line from style imports, each import will be forced to display on its own line.
-* **force_grid_wrap**: Force from imports to be grid wrapped regardless of line length.
+* **force_grid_wrap**: Force from imports to be grid wrapped regardless of line length, where the value given is the number of imports allowed before wrapping occurs.
 * **default_section**: The default section to place imports in, if their section can not be automatically determined.
 * **import_heading_future**: A comment to consistently place directly above future imports.
 * **import_heading_stdlib**: A comment to consistently place directly above imports from the standard library.

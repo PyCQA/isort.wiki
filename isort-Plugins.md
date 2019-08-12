@@ -9,7 +9,7 @@ Several plugins have been written that allow you to use isort to add, remove, an
 - **Neovim**
   - https://github.com/stsewd/isort.nvim#install - written and maintained by @stsewd.
 - **Emacs**: https://github.com/paetzke/py-isort.el - written and maintained by @paetzke.
-- **Sublime**: https://github.com/iham/sublime-text-isort-plugin#install - written @thijsdezoete updated by @jcugat and recently maintained by @iham.
+- **Sublime**: https://github.com/jcugat/sublime-text-isort-plugin#install - written by @thijsdezoete and updated by @jcugat
 - **[Atom](https://atom.io/)**: 
   - https://github.com/bh/atom-python-isort - written and maintained by @bh.
   - https://atom.io/packages/atom-isort - maintained by @lexicalunit

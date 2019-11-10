@@ -55,6 +55,7 @@ Below is a full reference of every setting isort accepts, alongside a basic expl
 * **from_first**: If set, from imports will be displayed above normal (straight) imports.
 * **case_sensitive**: If set, import sorting will take case in consideration when sorting.
 * **add_imports**: A comma-delimited list of imports to add to every file ran through isort.
+* **filter_files**: Tells isort to filter files even when they are explicitly passed in as part of the command. This is especially useful to get skip and skip_glob to work when running isort through pre-commit.
 * **force_sort_within_sections**: If set, imports will be sorted within their section independent to the import_type.
 * **force_alphabetical_sort**: If set, forces all imports to be sorted as a single section, instead of within other groups (such as straight vs from).
 

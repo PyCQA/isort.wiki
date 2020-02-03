@@ -15,6 +15,8 @@ When you set a command line argument that can be set more then once (For Example
 
     isort --skip file1.py --skip file2.py
 
+Command line settings may vary from the config list below. See `isort --help` for the correct arguments.
+
 ## Full reference of isort settings
 Below is a full reference of every setting isort accepts, alongside a basic explanation of its use:
 * **force_to_top**: Forces a list of imports to the top of their respective section. This works well for handling the unfortunate cases of import dependencies that occur in many projects.

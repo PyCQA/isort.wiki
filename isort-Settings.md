@@ -70,3 +70,15 @@ Below is a full reference of every setting isort accepts, alongside a basic expl
 
       import os
       from os import path
+
+* **reverse_relative**: If set, forces relative import to be sorted as Google style guide.
+
+  For example:
+
+      from . import y
+      from ..import x
+
+  and not the default behaviour (alphabetical order) of:
+
+      from .. import x
+      from . import y

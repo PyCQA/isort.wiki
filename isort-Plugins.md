@@ -5,6 +5,7 @@ Several plugins have been written that allow you to use isort to add, remove, an
   - https://github.com/fisadev/vim-isort#installation - written and maintained by @fisadev.
   - [ALE](https://github.com/w0rp/ale) ([isort fixer](https://github.com/w0rp/ale/blob/master/autoload/ale/fixers/isort.vim)) - `let g:ale_fixers = {'python': ['isort']}`
   - `command! -range=% Isort :<line1>,<line2>! isort -` - just add this to your ~/.vimrc
+  - https://github.com/brentyi/isort.vim#installation - written and maintained by @brentyi.
   - Just call `:%!isort -`
 - **Neovim**
   - https://github.com/stsewd/isort.nvim#install - written and maintained by @stsewd.

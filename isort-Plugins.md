@@ -18,7 +18,7 @@ Several plugins have been written that allow you to use isort to add, remove, an
 - **[pre-commit](http://pre-commit.com/)**: https://github.com/FalconSocial/pre-commit-python-sorter - written and maintained by @dinoshauer.
 - **Pycharm**
   - Option 1: **File Watcher**
-    - Local your `isort` installation path.
+    - Locate your `isort` installation path.
       - On macOS / Linux / BSD:
         ```
         $ which isort

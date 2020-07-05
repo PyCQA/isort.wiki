@@ -17,7 +17,29 @@ Several plugins have been written that allow you to use isort to add, remove, an
 - **[VSCode](https://code.visualstudio.com/)**: https://github.com/Microsoft/vscode-python - written and maintained by @DonJayamanne; now also by @Microsoft
 - **[pre-commit](http://pre-commit.com/)**: https://github.com/FalconSocial/pre-commit-python-sorter - written and maintained by @dinoshauer.
 - **Pycharm**
-  - ![pycharm screenhot 1](https://cloud.githubusercontent.com/assets/199071/7304139/15d0ab94-e9aa-11e4-9711-f08cd236f2c2.png)
-  - ![pycharm screenhot 2](https://cloud.githubusercontent.com/assets/199071/7304109/ec989980-e9a9-11e4-8708-a450791fc185.png)
-  - ![pycharm screenhot 3](https://cloud.githubusercontent.com/assets/199071/7304163/5274212a-e9aa-11e4-8963-f80a8cdb6344.png)
+  - Option 1: **File Watcher**
+    - Local your `isort` installation path.
+      - On macOS / Linux / BSD:
+        ```
+        $ which isort
+        /home/user/venv/bin/black  # Possible location
+        ```
+      - On Windows:
+        ```
+        > where black
+        C:\Users\User\venv\Scripts\isort.exe  # Possible location
+        ```
+    - Go to `Preferences or Settings -> Tools -> File Watchers` and click `+` to add a new watcher:
+       - Name: isort
+       - File Type: Python
+       - Scope: Project Files
+       - Program: <isort_location_from_previous_step>
+       - Arguments: `$FilePath$`
+       - Output paths to refresh: `$FilePath$`
+       - Working directory: `$ProjectFileDir$`
+       - Uncheck "Auto-save edited files to trigger the watcher"
+  - Option 2: **External Tool**
+    - ![pycharm screenhot 1](https://cloud.githubusercontent.com/assets/199071/7304139/15d0ab94-e9aa-11e4-9711-f08cd236f2c2.png)
+    - ![pycharm screenhot 2](https://cloud.githubusercontent.com/assets/199071/7304109/ec989980-e9a9-11e4-8708-a450791fc185.png)
+    - ![pycharm screenhot 3](https://cloud.githubusercontent.com/assets/199071/7304163/5274212a-e9aa-11e4-8963-f80a8cdb6344.png)
 - **Your Plugin**: If you create a new plugin, please feel free to add a reference to it here.

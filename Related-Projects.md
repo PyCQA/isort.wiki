@@ -14,5 +14,5 @@ isort is one of many projects that has the goal of helping Python developers ach
 * [importmagic](https://github.com/alecthomas/importmagic) - Automates importing while adhering to PEP 8.
 
 ## General re-factoring tools
-* [rope](http://rope.sourceforge.net/) - A python refactoring library with several features.
+* [rope](https://github.com/python-rope/rope) - A python refactoring library with several features.
 * [bicyclerepair.sourceforge.net](http://bicyclerepair.sourceforge.net/) - a library that can be added to IDEs and editors to provide refactoring capabilities.

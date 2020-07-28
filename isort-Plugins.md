@@ -22,7 +22,7 @@ Several plugins have been written that allow you to use isort to add, remove, an
       - On macOS / Linux / BSD:
         ```
         $ which isort
-        /home/user/venv/bin/black  # Possible location
+        /home/user/venv/bin/isort  # Possible location
         ```
       - On Windows:
         ```

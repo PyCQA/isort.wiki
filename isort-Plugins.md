@@ -26,7 +26,7 @@ Several plugins have been written that allow you to use isort to add, remove, an
         ```
       - On Windows:
         ```
-        > where black
+        > where isort
         C:\Users\User\venv\Scripts\isort.exe  # Possible location
         ```
     - Go to `Preferences or Settings -> Tools -> File Watchers` and click `+` to add a new watcher:

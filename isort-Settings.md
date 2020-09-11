@@ -82,3 +82,5 @@ Below is a full reference of every setting isort accepts, alongside a basic expl
 
       from .. import x
       from . import y
+
+* **profile**: If set, settings will be inherited from named profile. Available profiles can be found on [isort/profiles.py](https://github.com/PyCQA/isort/blob/develop/isort/profiles.py).

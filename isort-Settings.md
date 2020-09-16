@@ -1,3 +1,5 @@
+> This page is outdated. For up to date information refer to the [official configuration documentation](https://pycqa.github.io/isort/docs/configuration/options/).
+
 isort provides several ways to configure its behavior, so that it can work well with your project's unique style guidelines. 
 
 isort follows the following priority when applying settings:

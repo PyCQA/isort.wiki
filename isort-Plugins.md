@@ -38,6 +38,7 @@ Several plugins have been written that allow you to use isort to add, remove, an
        - Output paths to refresh: `$FilePath$`
        - Working directory: `$ProjectFileDir$`
        - Uncheck "Auto-save edited files to trigger the watcher"
+       - Uncheck "Trigger the watcher on external changes"
   - Option 2: **External Tool**
     - ![pycharm screenhot 1](https://cloud.githubusercontent.com/assets/199071/7304139/15d0ab94-e9aa-11e4-9711-f08cd236f2c2.png)
     - ![pycharm screenhot 2](https://cloud.githubusercontent.com/assets/199071/7304109/ec989980-e9a9-11e4-8708-a450791fc185.png)

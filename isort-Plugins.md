@@ -13,8 +13,8 @@ Several plugins have been written that allow you to use isort to add, remove, an
 - **Sublime**: https://github.com/jcugat/sublime-text-isort-plugin#install - written by @thijsdezoete and updated by @jcugat
 - **[Atom](https://atom.io/)**: 
   - https://github.com/bh/atom-python-isort - written by @bh.
-  - https://atom.io/packages/atom-isort - fork of the above by @lexicalunit
-  - https://atom.io/packages/formatters-python - written @ maintained by @utkarshgupta137
+  - https://atom.io/packages/atom-isort - fork of the above by @lexicalunit.
+  - https://atom.io/packages/formatters-python - written @ maintained by @utkarshgupta137.
 - **[VSCode](https://code.visualstudio.com/)**: https://github.com/Microsoft/vscode-python - written and maintained by @DonJayamanne; now also by @Microsoft
 - **[pre-commit](http://pre-commit.com/)**: https://github.com/FalconSocial/pre-commit-python-sorter - written and maintained by @dinoshauer.
 - **Pycharm**

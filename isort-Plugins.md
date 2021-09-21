@@ -20,23 +20,12 @@ Several plugins have been written that allow you to use isort to add, remove, an
 - **Pycharm**
   - Option 1: **File Watcher**
     - Make sure you have the [File Watchers](https://plugins.jetbrains.com/plugin/7177-file-watchers) plugin installed.
-    - Locate your `isort` installation path.
-      - On macOS / Linux / BSD:
-        ```
-        $ which isort
-        /home/user/venv/bin/isort  # Possible location
-        ```
-      - On Windows:
-        ```
-        > where isort
-        C:\Users\User\venv\Scripts\isort.exe  # Possible location
-        ```
     - Go to `Preferences or Settings -> Tools -> File Watchers` and click `+` to add a new watcher:
        - Name: isort
        - File Type: Python
        - Scope: Project Files
-       - Program: <isort_location_from_previous_step>
-       - Arguments: `$FilePath$`
+       - Program: `$PyInterpreterDirectory$/python`
+       - Arguments: `-m isort $FilePath$`
        - Output paths to refresh: `$FilePath$`
        - Working directory: `$ProjectFileDir$`
        - In Advanced Options

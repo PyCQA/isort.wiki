@@ -16,7 +16,7 @@ Several plugins have been written that allow you to use isort to add, remove, an
   - https://atom.io/packages/atom-isort - fork of the above by @lexicalunit.
   - https://atom.io/packages/formatters-python - written and maintained by @utkarshgupta137.
 - **[VSCode](https://code.visualstudio.com/)**: https://github.com/Microsoft/vscode-python - written and maintained by @DonJayamanne; now also by @Microsoft
-- **[pre-commit](http://pre-commit.com/)**: https://github.com/FalconSocial/pre-commit-python-sorter - written and maintained by @dinoshauer.
+- **[pre-commit](http://pre-commit.com/)**: officially supported through isort repo - see https://pycqa.github.io/isort/docs/configuration/pre-commit.html#seed-isort-config
 - **Pycharm**
   - Option 1: **File Watcher**
     - Make sure you have the [File Watchers](https://plugins.jetbrains.com/plugin/7177-file-watchers) plugin installed.

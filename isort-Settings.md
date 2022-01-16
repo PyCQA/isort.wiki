@@ -1,4 +1,4 @@
-> This page is outdated. For up to date information refer to the [official configuration documentation](https://pycqa.github.io/isort/docs/configuration/options/).
+> This page is outdated. For up to date information refer to the [official configuration documentation](https://pycqa.github.io/isort/docs/configuration/options.html).
 
 isort provides several ways to configure its behavior, so that it can work well with your project's unique style guidelines. 
 

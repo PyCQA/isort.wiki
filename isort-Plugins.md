@@ -21,12 +21,12 @@ Several plugins have been written that allow you to use isort to add, remove, an
   - Option 1: **File Watcher**
     - Make sure you have the [File Watchers](https://plugins.jetbrains.com/plugin/7177-file-watchers) plugin installed.
     - Go to `Preferences or Settings -> Tools -> File Watchers` and click `+` to add a new watcher:
-       - Name: isort
-       - File Type: Python
-       - Scope: Project Files
+       - Name: `isort`
+       - File Type: `Python`
+       - Scope: `Project Files`
        - Program: `$PyInterpreterDirectory$/python`
        - Arguments: `-m isort $FilePath$`
-         - If you are using for example, [Black](https://github.com/psf/black), use `-m isort $FilePath$ --profile black`
+         - If you are using code formatter such as [Black](https://github.com/psf/black), use `-m isort $FilePath$ --profile black` instead to avoid conflicts.
        - Output paths to refresh: `$FilePath$`
        - Working directory: `$ProjectFileDir$`
        - In Advanced Options

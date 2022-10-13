@@ -26,6 +26,7 @@ Several plugins have been written that allow you to use isort to add, remove, an
        - Scope: Project Files
        - Program: `$PyInterpreterDirectory$/python`
        - Arguments: `-m isort $FilePath$`
+         - If you are using for example, [Black](https://github.com/psf/black), use `-m isort $FilePath$ --profile black`
        - Output paths to refresh: `$FilePath$`
        - Working directory: `$ProjectFileDir$`
        - In Advanced Options

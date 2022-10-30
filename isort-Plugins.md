@@ -9,6 +9,7 @@ Several plugins have been written that allow you to use isort to add, remove, an
   - Just call `:%!isort -`
 - **Neovim**
   - https://github.com/stsewd/isort.nvim#install - written and maintained by @stsewd.
+  - https://github.com/jose-elias-alvarez/null-ls.nvim/blob/main/doc/BUILTINS.md#isort - LSP integration, written by @jose-elias-alvarez
 - **Emacs**: https://github.com/paetzke/py-isort.el - written and maintained by @paetzke.
 - **Sublime**: https://packagecontrol.io/packages/isort
 - **[Atom](https://atom.io/)**: 

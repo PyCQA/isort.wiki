@@ -19,8 +19,7 @@ Several plugins have been written that allow you to use isort to add, remove, an
 - **[VSCode](https://code.visualstudio.com/)**: https://github.com/Microsoft/vscode-python - written and maintained by @DonJayamanne; now also by @Microsoft
 - **[pre-commit](http://pre-commit.com/)**: officially supported through isort repo - see https://pycqa.github.io/isort/docs/configuration/pre-commit.html#seed-isort-config
 - **PyCharm**
-  - Option 1: [IsortConnect](https://plugins.jetbrains.com/plugin/15434-isortconnect)
-  - Option 2: **File Watcher**
+  - Option 1: **File Watcher**
     - Make sure you have the [File Watchers](https://plugins.jetbrains.com/plugin/7177-file-watchers) plugin installed.
     - Go to `Preferences or Settings -> Tools -> File Watchers` and click `+` to add a new watcher:
        - Name: `isort`
@@ -34,7 +33,7 @@ Several plugins have been written that allow you to use isort to add, remove, an
        - In Advanced Options
          - Uncheck "Auto-save edited files to trigger the watcher"
          - Uncheck "Trigger the watcher on external changes"
-  - Option 3: **External Tool**
+  - Option 2: **External Tool**
     - ![PyCharm screenshot 1](https://cloud.githubusercontent.com/assets/199071/7304139/15d0ab94-e9aa-11e4-9711-f08cd236f2c2.png)
     - ![PyCharm screenshot 2](https://cloud.githubusercontent.com/assets/199071/7304109/ec989980-e9a9-11e4-8708-a450791fc185.png)
     - ![PyCharm screenshot 3](https://cloud.githubusercontent.com/assets/199071/7304163/5274212a-e9aa-11e4-8963-f80a8cdb6344.png)
